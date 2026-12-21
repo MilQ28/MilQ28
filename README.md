@@ -137,7 +137,7 @@
   <h2>⚡ Recent Activity</h2>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR in [repo-name]
+1. 🚀 Published release [ATSYNC 1.1.0 Beta](https://github.com/MilQ28/ATSYNC-Downloads/releases/tag/v1.1.0) in [MilQ28/ATSYNC-Downloads](https://github.com/MilQ28/ATSYNC-Downloads)
 2. ⭐ Starred [repo-name]
 3. 📝 Committed to [repo-name]
 4. 🎉 Merged PR in [repo-name]
